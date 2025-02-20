@@ -1,4 +1,3 @@
-# Function Documentation Format
 ## Function Headers
 A function always begins with a function header, which is a series of comments that describe its purpose, context, and interface:
 
