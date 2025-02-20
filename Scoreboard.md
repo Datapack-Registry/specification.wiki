@@ -1,4 +1,3 @@
-# Scoreboard
 If your datapack creates scoreboards, the following directory structure should exist:
 
 ```yml
