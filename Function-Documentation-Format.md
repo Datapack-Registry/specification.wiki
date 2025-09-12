@@ -86,6 +86,11 @@ say @s
 ### Description
 The `@param` annotation specifies the name, type and description of a function parameter.
 
+The `<type>` must be one of:
+- `string`
+- `int`
+- `float`
+
 ### Syntax
 ```
 @param {<type>} <name> <description>
