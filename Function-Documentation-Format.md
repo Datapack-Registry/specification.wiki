@@ -29,17 +29,17 @@ Following the description is a series of annotation tags that define the functio
 # @param {string} macroName Description of macroName
 ```
 
-## Function Annotations
-### `@api`
-#### Description
+# Function Annotations
+## `@api`
+### Description
 Declares that the function is an API function. API functions are based on public functions, but are usually exposed as part of a versioned API that attempts to abstract the core logic to remain backward compatible where possible. API functions are otherwise virtually identical to public functions.
 
-#### Syntax
+### Syntax
 ```
 @api
 ```
 
-#### Example
+### Example
 ```mcfunction
 #> namespace
 # This function is part of an API.
@@ -51,17 +51,17 @@ scoreborad players set $api.internal api 42
 
 ---
 
-### `@deprecated`
-#### Description
+## `@deprecated`
+### Description
 Declares that this function should no longer be used and may be removed in a future version of the datapack.
 It is always recommended to specify a replacement function that should be used instead.
 
-#### Syntax
+### Syntax
 ```
 @deprecated [<text>]
 ```
 
-#### Example
+### Example
 ```mcfunction
 #> namespace
 # This function loggs the current player in the chat.
@@ -82,16 +82,16 @@ say @s
 
 ---
 
-### `@param`
-#### Description
+## `@param`
+### Description
 The `@param` annotation specifies the name, type and description of a function parameter.
 
-#### Syntax
+### Syntax
 ```
 @param {<type>} <name> <description>
 ```
 
-#### Example
+### Example
 ```mcfunction
 #> namespace
 # This function greets a user.
@@ -112,16 +112,16 @@ $say These are the numbers: $(numbers)
 
 ---
 
-### `@public`
-#### Description
+## `@public`
+### Description
 Declares that this function should/may be called outside the datapack. For example, by the player or in a command block. These functions should be simple and clearly structured so that they can be used easily from the outside.
 
-#### Syntax
+### Syntax
 ```
 @public
 ```
 
-#### Example
+### Example
 ```mcfunction
 #> namespace
 # This function can be called from a command block.
@@ -133,16 +133,16 @@ say Hey, @s.
 
 ---
 
-### `@reads`
-#### Description
+## `@reads`
+### Description
 Declares that this value is being read by the function. The syntax is identical to [`@writes`](#writes).
 
-#### Syntax
+### Syntax
 ```
 @reads {storage|scoreboard} <id> [<path>|<entity>]
 ```
 
-#### Example
+### Example
 ```mcfunction
 #> namespace
 # This function reads from a storage and returns that value.
@@ -163,16 +163,16 @@ return run scoreboard players get @s namespace.example
 
 ---
 
-### `@returns`
-#### Description
+## `@returns`
+### Description
 Declares the return value of the function. The return value can either be a boolean value, such as `fail` (falsy) or an integer (truthy), or just an integer (int).
 
-#### Syntax
+### Syntax
 ```
 @returns {boolean|int} <description>
 ```
 
-#### Example
+### Example
 ```mcfunction
 #> namespace
 # This function always fails.
@@ -193,16 +193,16 @@ return 42
 
 ---
 
-### `@see`
-#### Description
+## `@see`
+### Description
 Declares a reference to refer to another function that may be related to the one being documented.
 
-#### Syntax
+### Syntax
 ```
 @see <path>
 ```
 
-#### Example
+### Example
 ```mcfunction
 #> namespace
 # This function references an other function.
@@ -212,16 +212,16 @@ Declares a reference to refer to another function that may be related to the one
 
 ---
 
-### `@this`
-#### Description
+## `@this`
+### Description
 Declares what the keyword this refers to when it is used within the function. It is often necessary to mark an entity with the "this" tag in order to be able to refer to it later.
 
-#### Syntax
+### Syntax
 ```
 @this <entity> [<description>]
 ```
 
-#### Example
+### Example
 ```mcfunction
 #> namespace
 # This function says who is 'this'.
@@ -233,16 +233,16 @@ say @a[tag=this] is the current 'this' reference.
 
 ---
 
-### `@writes`
-#### Description
+## `@writes`
+### Description
 Declares that this value is being written by the function. The syntax is identical to [`@reads`](#reads).
 
-#### Syntax
+### Syntax
 ```
 @writes {storage|scoreboard} <id> [<path>|<entity>]
 ```
 
-#### Example
+### Example
 ```mcfunction
 #> namespace
 # This function writes to a storage.
