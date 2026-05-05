@@ -1,7 +1,6 @@
 If your datapack creates advancements, the following directory structure should exist:
 
 # Structure
-Please use the following directory structure:
 
 ```yml
 Datapack/
