@@ -226,7 +226,7 @@ Declares what the keyword this refers to when it is used within the function. It
 
 ### Syntax
 ```
-@this <entity> [<description>]
+@this <description>
 ```
 
 ### Example
@@ -234,7 +234,7 @@ Declares what the keyword this refers to when it is used within the function. It
 #> namespace
 # This function says who is 'this'.
 #
-# @this player The player that triggered the advancement.
+# @this The player that triggered the advancement.
 
 say @a[tag=this] is the current 'this' reference.
 ```
