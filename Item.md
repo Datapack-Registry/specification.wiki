@@ -1,7 +1,5 @@
 If your Datapack provides items for a player, the following functions should be available to the player:
 
-# Structure
-
 ```yml
 Datapack/
 ├─ pack.mcmeta
