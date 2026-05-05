@@ -1,7 +1,5 @@
 If your datapack creates advancements, the following directory structure should exist:
 
-# Structure
-
 ```yml
 Datapack/
 ├─ pack.mcmeta
