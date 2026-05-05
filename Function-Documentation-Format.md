@@ -90,6 +90,9 @@ The `<type>` must be one of:
 - `string`
 - `int`
 - `float`
+- `object`
+
+> You can also create arrays from all the types or a mixed type.
 
 ### Syntax
 ```
